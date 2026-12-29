@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Nimozi | Admin sign in</title>
+  <meta name="description" content="Sign in to the Nimozi administrator dashboard.">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1c3025">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="images/nimozi-logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/nimozi-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-admin-entry="true">
+  <header>
+    <a class="logo" href="index.html" aria-label="Nimozi storefront"><img src="images/nimozi-logo.svg" alt=""><span>NIMOZI</span></a>
+    <nav class="utility-nav" aria-label="Account and shopping">
+      <button class="g" id="ordersb" onclick="go('orders')">Orders</button>
+      <button class="g" id="acc" onclick="go('login')">Log in</button>
+      <button class="g" id="portalb" hidden></button>
+      <label class="language-control"><span class="sr-only">Language</span><select id="language-picker" aria-label="Select language" onchange="setLanguage(this.value)"></select></label>
+      <button id="cartb" onclick="go('cart')">Cart 0</button>
+    </nav>
+  </header>
+  <main id="m"></main>
+  <footer class="admin-access-footer"><a href="index.html">Back to storefront</a></footer>
+  <dialog id="product-dialog" aria-label="Product details"></dialog>
+  <div id="toast" role="status"></div>
+  <script src="localization.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+  <script src="marketplace.js"></script>
+  <script src="pwa.js"></script>
+</body>
+</html>

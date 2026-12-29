@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Nimozi | Considered style for everyday living</title>
+<meta name="description" content="Explore thoughtful everyday clothing, curated collections and original Nimozi fashion illustrations.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1c3025">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nimozi">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="images/nimozi-logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/nimozi-icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+  <button class="logo" onclick="go('home')" aria-label="Nimozi home"><img src="images/nimozi-logo.svg" alt=""><span>NIMOZI</span></button>
+  <nav class="collection-nav" aria-label="Collections">
+    <button class="g" onclick="go('shop')">Shop</button>
+    <button class="g" onclick="go('new')">New in</button>
+    <button class="g" onclick="go('women')">Women</button>
+    <button class="g" onclick="go('men')">Men</button>
+    <button class="g" onclick="go('kids')">Kids</button>
+    <button class="g" onclick="go('shoes')">Shoes</button>
+    <button class="g" onclick="go('bags')">Bags</button>
+    <button class="g" onclick="go('brands')">Brands</button>
+  </nav>
+  <nav class="utility-nav" aria-label="Account and shopping">
+    <button class="g" id="ordersb" onclick="go('orders')">Orders</button>
+    <button class="g" id="acc" onclick="go('login')">Log in</button>
+    <button class="g" id="portalb" hidden></button>
+    <label class="language-control"><span class="sr-only">Language</span><select id="language-picker" aria-label="Select language" onchange="setLanguage(this.value)"></select></label>
+    <button id="cartb" onclick="go('cart')">Cart 0</button>
+  </nav>
+</header>
+<main id="m"></main>
+<footer class="admin-access-footer">
+  <a class="g admin-access-button" href="admin.html" aria-label="Admin sign in" title="Admin sign in">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 0 1 10 0v3M5 10h14v11H5z"/><path d="M12 14v3"/></svg>
+    <span>Admin</span>
+  </a>
+</footer>
+<dialog id="product-dialog" aria-label="Product details"></dialog>
+<div id="toast" role="status"></div>
+<script src="localization.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="script.js"></script>
+<script src="marketplace.js"></script>
+<script src="pwa.js"></script></body></html>

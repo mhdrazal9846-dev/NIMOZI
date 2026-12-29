@@ -1,0 +1,18 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/brands",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/bags",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/brand/:slug",
+      "destination": "/brand.html?slug=:slug"
+    }
+  ]
+}
